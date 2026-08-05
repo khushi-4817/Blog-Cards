@@ -1,4 +1,4 @@
-# React Components Demo
+# Blog Cards
 
 This small project demonstrates five reusable React components: `Header`, `Footer`, `Card`, `Button`, and `Form`. It uses Vite for a minimal development setup.
 
